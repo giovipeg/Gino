@@ -12,7 +12,7 @@ A Python library to teleoperate SO-100(1) 5DoF robot arms without the need of a 
 </p>
 
 ## ⚠️ IMPORTANT NOTE ⚠️
-The day before releasing the repo I stumbled upon [this post](https://www.linkedin.com/feed/update/urn:li:activity:7374436299757264896/). About 30hrs before this repo went public Hugging Face released their own teleop software which works by the same principle, rendering this whole thing basically useless. I decided to publish this anyway since it was nearly finished and I had already put some effort into it. That said, if you're interested in this functionality, the native LeRobot option is recommended.
+The day before releasing the repo Hugging Face released their own teleop software which works by the same principle. I decided to publish this anyway since it was nearly finished and I had already put some effort into it. That said, if you're interested in this functionality, the native LeRobot option is recommended.
 
 
 ## How does it work
@@ -165,10 +165,10 @@ This feature was never implemented because the official version of a similar sol
 As previously mentioned I would like to warmly thank:
 
 
-- Joe Clinton for [hand_teleop](https://github.com/Joeclinton1/hand-teleop). Which provided a strong base for the development of the inverse kinematics algorithm.
-- Spes Robotics for [teleop](https://github.com/SpesRobotics/teleop) which provided the idea behind the whole app.
+- Joe Clinton for [hand_teleop](https://github.com/Joeclinton1/hand-teleop)
+- Spes Robotics for [teleop](https://github.com/SpesRobotics/teleop)
 - HuggingFace and TheRobotStudio for their awesome work on the [LeRobot](https://github.com/huggingface/lerobot) project.
-- LAAS-CNRS for the [Pinocchio](https://stack-of-tasks.github.io/pinocchio/) library. Way too many times we think that research (especially public one) is confined inside labs and never finds applications in the real world. This library and all the amazing things I discovered people create with it demonstrate that it is not the case.
+- LAAS-CNRS for the [Pinocchio](https://stack-of-tasks.github.io/pinocchio/) library
 
 
 ## License
